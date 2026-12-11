@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T10:00:56.739Z",
+  "last_updated": "2026-12-11T10:01:54.308Z",
   "results": {
     "11:00 AM": {
       "set": "1439.55",
@@ -30,14 +30,14 @@
       "value": "53807.92",
       "twod": "37",
       "date": "2026-12-11",
-      "is_locked": false,
-      "updated_at": "2026-12-11T10:00:56.739Z"
+      "is_locked": true,
+      "locked_at": "2026-12-11T10:01:54.308Z"
     }
   },
   "latest_result": {
     "set": "1436.03",
     "value": "53807.92",
     "twod": "37",
-    "updated_at": "2026-12-11T10:00:56.739Z"
+    "updated_at": "2026-12-11T10:01:54.308Z"
   }
 }
