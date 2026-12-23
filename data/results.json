@@ -1,43 +1,39 @@
 {
-  "last_updated": "2026-12-23T17:29:54.138Z",
+  "last_updated": "2026-12-23T17:30:54.159Z",
   "results": {
     "11:00 AM": {
-      "set": "1456.71",
-      "value": "17061.49",
-      "twod": "11",
+      "set": "--",
+      "value": "--",
+      "twod": "--",
       "date": "2026-12-23",
-      "is_locked": true,
-      "locked_at": "2026-12-23T04:32:54.063Z"
+      "is_locked": false
     },
     "12:01 PM": {
-      "set": "1454.43",
-      "value": "21646.91",
-      "twod": "36",
+      "set": "--",
+      "value": "--",
+      "twod": "--",
       "date": "2026-12-23",
-      "is_locked": true,
-      "locked_at": "2026-12-23T05:32:53.967Z"
+      "is_locked": false
     },
     "3:00 PM": {
-      "set": "1453.95",
-      "value": "29371.13",
-      "twod": "51",
+      "set": "--",
+      "value": "--",
+      "twod": "--",
       "date": "2026-12-23",
-      "is_locked": true,
-      "locked_at": "2026-12-23T08:32:54.188Z"
+      "is_locked": false
     },
     "4:30 PM": {
-      "set": "1453.43",
-      "value": "36436.78",
-      "twod": "36",
+      "set": "--",
+      "value": "--",
+      "twod": "--",
       "date": "2026-12-23",
-      "is_locked": true,
-      "locked_at": "2026-12-23T10:01:54.666Z"
+      "is_locked": false
     }
   },
   "latest_result": {
-    "set": "1453.43",
-    "value": "36436.78",
-    "twod": "36",
-    "updated_at": "2026-12-23T17:29:54.138Z"
+    "set": "--",
+    "value": "--",
+    "twod": "--",
+    "updated_at": "2026-12-23T17:30:54.159Z"
   }
 }
