@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T10:00:54.212Z",
+  "last_updated": "2027-01-01T10:01:54.131Z",
   "results": {
     "11:00 AM": {
       "set": "1487.13",
@@ -22,22 +22,22 @@
       "value": "58570.12",
       "twod": "30",
       "date": "2027-01-01",
-      "is_locked": false,
-      "updated_at": "2027-01-01T10:00:54.212Z"
+      "is_locked": true,
+      "locked_at": "2027-01-01T10:01:54.131Z"
     },
     "4:30 PM": {
       "set": "1487.13",
       "value": "58570.12",
       "twod": "30",
       "date": "2027-01-01",
-      "is_locked": false,
-      "updated_at": "2027-01-01T10:00:54.212Z"
+      "is_locked": true,
+      "locked_at": "2027-01-01T10:01:54.131Z"
     }
   },
   "latest_result": {
     "set": "1487.13",
     "value": "58570.12",
     "twod": "30",
-    "updated_at": "2027-01-01T10:00:54.212Z"
+    "updated_at": "2027-01-01T10:01:54.131Z"
   }
 }
